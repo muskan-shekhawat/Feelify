@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none">
+  <defs>
+    <linearGradient id="sadBg" x1="12" y1="12" x2="148" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F0F7FF"/>
+      <stop offset="55%" stop-color="#DBEAFE"/>
+      <stop offset="100%" stop-color="#C7D2FE"/>
+    </linearGradient>
+    <linearGradient id="sadDrop" x1="80" y1="40" x2="80" y2="118" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#93C5FD"/>
+      <stop offset="55%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="148" height="148" rx="40" fill="url(#sadBg)" stroke="#FFFFFF" stroke-width="3"/>
+  <circle cx="80" cy="78" r="46" fill="#BFDBFE" fill-opacity="0.45"/>
+  <path d="M80 38 C80 38 108 68 108 86 C108 101.5 95.5 114 80 114 C64.5 114 52 101.5 52 86 C52 68 80 38 80 38 Z" fill="url(#sadDrop)"/>
+  <path d="M68 78 C65 86 67 95 74 100" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="80" cy="126" rx="32" ry="7" stroke="#60A5FA" stroke-opacity="0.45" stroke-width="3"/>
+  <ellipse cx="80" cy="127" rx="46" ry="10" stroke="#818CF8" stroke-opacity="0.25" stroke-width="2.5"/>
+</svg>

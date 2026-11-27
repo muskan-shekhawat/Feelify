@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none">
+  <defs>
+    <linearGradient id="romBg" x1="12" y1="12" x2="148" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF5FA"/>
+      <stop offset="50%" stop-color="#F7E5EF"/>
+      <stop offset="100%" stop-color="#F2CDE5"/>
+    </linearGradient>
+    <linearGradient id="romHeart" x1="48" y1="48" x2="114" y2="118" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F9A8D4"/>
+      <stop offset="55%" stop-color="#F472B6"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="148" height="148" rx="40" fill="url(#romBg)" stroke="#FFFFFF" stroke-width="3"/>
+  <circle cx="80" cy="80" r="46" fill="#FBCFE8" fill-opacity="0.48"/>
+  <path d="M80 114 C80 114 42 91 42 66 C42 52.5 52.5 43 65 43 C72.5 43 78.2 46.8 80 51.5 C81.8 46.8 87.5 43 95 43 C107.5 43 118 52.5 118 66 C118 91 80 114 80 114 Z" fill="url(#romHeart)"/>
+  <path d="M55 62 C55 56 60 52 66 52" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="4" stroke-linecap="round"/>
+  <path d="M118 40 L121 46 L127 49 L121 52 L118 58 L115 52 L109 49 L115 46 Z" fill="#EC4899" fill-opacity="0.5"/>
+</svg>

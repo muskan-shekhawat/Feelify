@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none">
+  <defs>
+    <linearGradient id="eneBg" x1="12" y1="12" x2="148" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5F3FF"/>
+      <stop offset="50%" stop-color="#E6D6FA"/>
+      <stop offset="100%" stop-color="#FFEDD5"/>
+    </linearGradient>
+    <linearGradient id="eneCore" x1="52" y1="44" x2="112" y2="118" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B99AE8"/>
+      <stop offset="50%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="148" height="148" rx="40" fill="url(#eneBg)" stroke="#FFFFFF" stroke-width="3"/>
+  <ellipse cx="80" cy="80" rx="52" ry="26" transform="rotate(-26 80 80)" stroke="#B99AE8" stroke-opacity="0.55" stroke-width="3"/>
+  <ellipse cx="80" cy="80" rx="52" ry="26" transform="rotate(26 80 80)" stroke="#FB923C" stroke-opacity="0.55" stroke-width="3"/>
+  <circle cx="80" cy="80" r="30" fill="url(#eneCore)"/>
+  <path d="M84 56 L66 83 H80 L76 105 L94 78 H80 L84 56 Z" fill="#FFFFFF"/>
+</svg>

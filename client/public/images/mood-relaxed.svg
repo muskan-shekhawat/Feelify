@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none">
+  <defs>
+    <linearGradient id="relBg" x1="12" y1="12" x2="148" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F0FDF4"/>
+      <stop offset="50%" stop-color="#DCFCE7"/>
+      <stop offset="100%" stop-color="#CCFBF1"/>
+    </linearGradient>
+    <linearGradient id="relLeaf" x1="46" y1="48" x2="114" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6EE7B7"/>
+      <stop offset="55%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="148" height="148" rx="40" fill="url(#relBg)" stroke="#FFFFFF" stroke-width="3"/>
+  <circle cx="80" cy="78" r="46" fill="#A7F3D0" fill-opacity="0.45"/>
+  <path d="M52 94 C42 94 36 86 36 77 C36 68 43 61 52 60 C56 48 67 42 79 44 C91 46 99 55 101 66 C111 67 120 74 120 83 C120 90 113 94 104 94 Z" fill="url(#relLeaf)"/>
+  <path d="M56 64 C63 54 75 50 86 54" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="4" stroke-linecap="round"/>
+  <path d="M44 112 Q62 105 80 112 T116 112" stroke="#10B981" stroke-opacity="0.45" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M56 125 Q68 120 80 125 T104 125" stroke="#14B8A6" stroke-opacity="0.35" stroke-width="3" stroke-linecap="round"/>
+</svg>

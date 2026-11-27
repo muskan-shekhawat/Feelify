@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 120" fill="none">
+  <defs>
+    <linearGradient id="feelifySwirl" x1="28" y1="20" x2="148" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A88FD1"/>
+      <stop offset="55%" stop-color="#8E72BE"/>
+      <stop offset="100%" stop-color="#B99AE8"/>
+    </linearGradient>
+  </defs>
+  <!-- Left smaller floating dot -->
+  <circle cx="53" cy="36" r="8.5" fill="#9E82CA"/>
+  <!-- Right larger floating dot -->
+  <circle cx="115" cy="21" r="12.5" fill="#9376C1"/>
+  <!-- Sweeping infinity-heart ribbon matching Feelify logo -->
+  <path
+    d="M111 72 C84 74 63 54 44 55 C27 56 22 72 34 82 C48 92 73 74 96 54 C118 36 146 37 151 60 C155 78 131 94 74 113 C99 98 142 81 142 61 C142 46 121 44 102 60 C77 80 48 98 30 85 C15 74 20 50 43 49 C64 48 84 69 111 72 Z"
+    fill="url(#feelifySwirl)"
+  />
+</svg>
