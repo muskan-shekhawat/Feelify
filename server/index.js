@@ -10,7 +10,9 @@ dotenv.config({ path: ENV_PATH });
 
 const app = express();
 const PORT = Number(process.env.PORT) || 4000;
-const DATA_DIR = path.join(__dirname, "data");
+const DATA_DIR = process.env.VERCEL
+  ? path.join("/tmp", "feelify-data")
+  : path.join(__dirname, "data");
 const SUBMISSIONS_FILE = path.join(DATA_DIR, "submissions.json");
 
 app.use(cors());
@@ -648,6 +650,10 @@ app.post("/api/contact", (req, res) => {
   res.status(201).json({ ok: true, submission: saved });
 });
 
-app.listen(PORT, () => {
-  console.log(`Feelify server listening on http://localhost:${PORT}`);
-});
+if (!process.env.VERCEL) {
+  app.listen(PORT, () => {
+    console.log(`Feelify server listening on http://localhost:${PORT}`);
+  });
+}
+
+module.exports = app;
